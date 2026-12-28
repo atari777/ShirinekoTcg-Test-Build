@@ -1994,13 +1994,13 @@ var tempI64;
 // === Body ===
 
 var ASM_CONSTS = {
-  4997152: function() {return Module.webglContextAttributes.premultipliedAlpha;},  
- 4997213: function() {return Module.webglContextAttributes.preserveDrawingBuffer;},  
- 4997277: function() {return Module.webglContextAttributes.powerPreference;},  
- 4997335: function() {Module['emscripten_get_now_backup'] = performance.now;},  
- 4997390: function($0) {performance.now = function() { return $0; };},  
- 4997438: function($0) {performance.now = function() { return $0; };},  
- 4997486: function() {performance.now = Module['emscripten_get_now_backup'];}
+  4997632: function() {return Module.webglContextAttributes.premultipliedAlpha;},  
+ 4997693: function() {return Module.webglContextAttributes.preserveDrawingBuffer;},  
+ 4997757: function() {return Module.webglContextAttributes.powerPreference;},  
+ 4997815: function() {Module['emscripten_get_now_backup'] = performance.now;},  
+ 4997870: function($0) {performance.now = function() { return $0; };},  
+ 4997918: function($0) {performance.now = function() { return $0; };},  
+ 4997966: function() {performance.now = Module['emscripten_get_now_backup'];}
 };
 
 
