@@ -1994,13 +1994,13 @@ var tempI64;
 // === Body ===
 
 var ASM_CONSTS = {
-  4998400: function() {return Module.webglContextAttributes.premultipliedAlpha;},  
- 4998461: function() {return Module.webglContextAttributes.preserveDrawingBuffer;},  
- 4998525: function() {return Module.webglContextAttributes.powerPreference;},  
- 4998583: function() {Module['emscripten_get_now_backup'] = performance.now;},  
- 4998638: function($0) {performance.now = function() { return $0; };},  
- 4998686: function($0) {performance.now = function() { return $0; };},  
- 4998734: function() {performance.now = Module['emscripten_get_now_backup'];}
+  4998880: function() {return Module.webglContextAttributes.premultipliedAlpha;},  
+ 4998941: function() {return Module.webglContextAttributes.preserveDrawingBuffer;},  
+ 4999005: function() {return Module.webglContextAttributes.powerPreference;},  
+ 4999063: function() {Module['emscripten_get_now_backup'] = performance.now;},  
+ 4999118: function($0) {performance.now = function() { return $0; };},  
+ 4999166: function($0) {performance.now = function() { return $0; };},  
+ 4999214: function() {performance.now = Module['emscripten_get_now_backup'];}
 };
 
 
@@ -16843,13 +16843,13 @@ var dynCall_jjji = Module["dynCall_jjji"] = createExportWrapper("dynCall_jjji");
 var dynCall_ddiii = Module["dynCall_ddiii"] = createExportWrapper("dynCall_ddiii");
 
 /** @type {function(...*):?} */
+var dynCall_viiji = Module["dynCall_viiji"] = createExportWrapper("dynCall_viiji");
+
+/** @type {function(...*):?} */
 var dynCall_jdi = Module["dynCall_jdi"] = createExportWrapper("dynCall_jdi");
 
 /** @type {function(...*):?} */
 var dynCall_vijiiiii = Module["dynCall_vijiiiii"] = createExportWrapper("dynCall_vijiiiii");
-
-/** @type {function(...*):?} */
-var dynCall_viiji = Module["dynCall_viiji"] = createExportWrapper("dynCall_viiji");
 
 /** @type {function(...*):?} */
 var dynCall_ijji = Module["dynCall_ijji"] = createExportWrapper("dynCall_ijji");
@@ -18832,6 +18832,17 @@ function invoke_iiiiijiii(index,a1,a2,a3,a4,a5,a6,a7,a8,a9) {
   }
 }
 
+function invoke_viiji(index,a1,a2,a3,a4,a5) {
+  var sp = stackSave();
+  try {
+    dynCall_viiji(index,a1,a2,a3,a4,a5);
+  } catch(e) {
+    stackRestore(sp);
+    if (e !== e+0) throw e;
+    _setThrew(1, 0);
+  }
+}
+
 function invoke_jdi(index,a1,a2) {
   var sp = stackSave();
   try {
@@ -18847,17 +18858,6 @@ function invoke_vijiiiii(index,a1,a2,a3,a4,a5,a6,a7,a8) {
   var sp = stackSave();
   try {
     dynCall_vijiiiii(index,a1,a2,a3,a4,a5,a6,a7,a8);
-  } catch(e) {
-    stackRestore(sp);
-    if (e !== e+0) throw e;
-    _setThrew(1, 0);
-  }
-}
-
-function invoke_viiji(index,a1,a2,a3,a4,a5) {
-  var sp = stackSave();
-  try {
-    dynCall_viiji(index,a1,a2,a3,a4,a5);
   } catch(e) {
     stackRestore(sp);
     if (e !== e+0) throw e;
