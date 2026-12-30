@@ -1994,13 +1994,13 @@ var tempI64;
 // === Body ===
 
 var ASM_CONSTS = {
-  5003264: function() {return Module.webglContextAttributes.premultipliedAlpha;},  
- 5003325: function() {return Module.webglContextAttributes.preserveDrawingBuffer;},  
- 5003389: function() {return Module.webglContextAttributes.powerPreference;},  
- 5003447: function() {Module['emscripten_get_now_backup'] = performance.now;},  
- 5003502: function($0) {performance.now = function() { return $0; };},  
- 5003550: function($0) {performance.now = function() { return $0; };},  
- 5003598: function() {performance.now = Module['emscripten_get_now_backup'];}
+  5003552: function() {return Module.webglContextAttributes.premultipliedAlpha;},  
+ 5003613: function() {return Module.webglContextAttributes.preserveDrawingBuffer;},  
+ 5003677: function() {return Module.webglContextAttributes.powerPreference;},  
+ 5003735: function() {Module['emscripten_get_now_backup'] = performance.now;},  
+ 5003790: function($0) {performance.now = function() { return $0; };},  
+ 5003838: function($0) {performance.now = function() { return $0; };},  
+ 5003886: function() {performance.now = Module['emscripten_get_now_backup'];}
 };
 
 
@@ -16819,7 +16819,7 @@ var dynCall_iiifi = Module["dynCall_iiifi"] = createExportWrapper("dynCall_iiifi
 var dynCall_viiiifi = Module["dynCall_viiiifi"] = createExportWrapper("dynCall_viiiifi");
 
 /** @type {function(...*):?} */
-var dynCall_iiffi = Module["dynCall_iiffi"] = createExportWrapper("dynCall_iiffi");
+var dynCall_viiji = Module["dynCall_viiji"] = createExportWrapper("dynCall_viiji");
 
 /** @type {function(...*):?} */
 var dynCall_jdi = Module["dynCall_jdi"] = createExportWrapper("dynCall_jdi");
@@ -16828,7 +16828,7 @@ var dynCall_jdi = Module["dynCall_jdi"] = createExportWrapper("dynCall_jdi");
 var dynCall_vijiiiii = Module["dynCall_vijiiiii"] = createExportWrapper("dynCall_vijiiiii");
 
 /** @type {function(...*):?} */
-var dynCall_viiji = Module["dynCall_viiji"] = createExportWrapper("dynCall_viiji");
+var dynCall_iiffi = Module["dynCall_iiffi"] = createExportWrapper("dynCall_iiffi");
 
 /** @type {function(...*):?} */
 var dynCall_jijii = Module["dynCall_jijii"] = createExportWrapper("dynCall_jijii");
@@ -18810,6 +18810,17 @@ function invoke_ijji(index,a1,a2,a3,a4,a5) {
   }
 }
 
+function invoke_viiji(index,a1,a2,a3,a4,a5) {
+  var sp = stackSave();
+  try {
+    dynCall_viiji(index,a1,a2,a3,a4,a5);
+  } catch(e) {
+    stackRestore(sp);
+    if (e !== e+0) throw e;
+    _setThrew(1, 0);
+  }
+}
+
 function invoke_jdi(index,a1,a2) {
   var sp = stackSave();
   try {
@@ -18825,17 +18836,6 @@ function invoke_vijiiiii(index,a1,a2,a3,a4,a5,a6,a7,a8) {
   var sp = stackSave();
   try {
     dynCall_vijiiiii(index,a1,a2,a3,a4,a5,a6,a7,a8);
-  } catch(e) {
-    stackRestore(sp);
-    if (e !== e+0) throw e;
-    _setThrew(1, 0);
-  }
-}
-
-function invoke_viiji(index,a1,a2,a3,a4,a5) {
-  var sp = stackSave();
-  try {
-    dynCall_viiji(index,a1,a2,a3,a4,a5);
   } catch(e) {
     stackRestore(sp);
     if (e !== e+0) throw e;
