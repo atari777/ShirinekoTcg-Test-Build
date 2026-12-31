@@ -1994,13 +1994,13 @@ var tempI64;
 // === Body ===
 
 var ASM_CONSTS = {
-  5006896: function() {return Module.webglContextAttributes.premultipliedAlpha;},  
- 5006957: function() {return Module.webglContextAttributes.preserveDrawingBuffer;},  
- 5007021: function() {return Module.webglContextAttributes.powerPreference;},  
- 5007079: function() {Module['emscripten_get_now_backup'] = performance.now;},  
- 5007134: function($0) {performance.now = function() { return $0; };},  
- 5007182: function($0) {performance.now = function() { return $0; };},  
- 5007230: function() {performance.now = Module['emscripten_get_now_backup'];}
+  5008096: function() {return Module.webglContextAttributes.premultipliedAlpha;},  
+ 5008157: function() {return Module.webglContextAttributes.preserveDrawingBuffer;},  
+ 5008221: function() {return Module.webglContextAttributes.powerPreference;},  
+ 5008279: function() {Module['emscripten_get_now_backup'] = performance.now;},  
+ 5008334: function($0) {performance.now = function() { return $0; };},  
+ 5008382: function($0) {performance.now = function() { return $0; };},  
+ 5008430: function() {performance.now = Module['emscripten_get_now_backup'];}
 };
 
 
@@ -16681,12 +16681,6 @@ var dynCall_iijiii = Module["dynCall_iijiii"] = createExportWrapper("dynCall_iij
 var dynCall_vijii = Module["dynCall_vijii"] = createExportWrapper("dynCall_vijii");
 
 /** @type {function(...*):?} */
-var dynCall_viiiiiiii = Module["dynCall_viiiiiiii"] = createExportWrapper("dynCall_viiiiiiii");
-
-/** @type {function(...*):?} */
-var dynCall_viiji = Module["dynCall_viiji"] = createExportWrapper("dynCall_viiji");
-
-/** @type {function(...*):?} */
 var dynCall_iiidii = Module["dynCall_iiidii"] = createExportWrapper("dynCall_iiidii");
 
 /** @type {function(...*):?} */
@@ -16694,6 +16688,12 @@ var dynCall_viidi = Module["dynCall_viidi"] = createExportWrapper("dynCall_viidi
 
 /** @type {function(...*):?} */
 var dynCall_viiiiiii = Module["dynCall_viiiiiii"] = createExportWrapper("dynCall_viiiiiii");
+
+/** @type {function(...*):?} */
+var dynCall_viiiiiiii = Module["dynCall_viiiiiiii"] = createExportWrapper("dynCall_viiiiiiii");
+
+/** @type {function(...*):?} */
+var dynCall_viiji = Module["dynCall_viiji"] = createExportWrapper("dynCall_viiji");
 
 /** @type {function(...*):?} */
 var dynCall_viiiiiiiii = Module["dynCall_viiiiiiiii"] = createExportWrapper("dynCall_viiiiiiiii");
